@@ -1,0 +1,20 @@
+{
+  "name": "alibabacloud_rds20140815",
+  "package": "alibabacloud-rds20140815",
+  "version": "1.0.0",
+  "title": "مكتبة alibabacloud_rds20140815 للغة APL",
+  "description": "مكتبة alibabacloud_rds20140815 للغة APL. كلمات عربية للغة APL تلف حزمة alibabacloud_rds20140815.",
+  "entry": "alibabacloud_rds20140815_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alibabacloud-rds20140815"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alibabacloud_rds20140815"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_rds20140815"
+}
